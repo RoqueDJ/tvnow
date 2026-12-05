@@ -15,13 +15,7 @@ USER_AGENT = "Mozilla/5.0"
 
 CHANNELS = {
     "nickelodeon": "https://cache0.wonvt.st/live/1ewxgzu023dos60vlh62k/master.m3u8",
-    "disney-channel": "https://cache0.wonvt.st/live/0i3hubv0wk47dd1l1o550/master.m3u8",
-    "disney-junior": "https://cache0.wonvt.st/live/12axgb204j4al111stg8p/master.m3u8",
-    "disney-xd": "https://cache0.wonvt.st/live/0sw6uxy1c6ro7z0wmk5ex/master.m3u8",
-    "cartoon-network": "https://cache0.wonvt.st/live/162nn8p18ljgc71v5dou4/master.m3u8",
-    "nicktoons": "https://cache0.wonvt.st/live/06dd65k13kqj0919p35h0/master.m3u8",
-    "nick-jr": "https://cache0.wonvt.st/live/1bex0aj18f1l6i1q5egjg/master.m3u8",
-    "comedy-central": "https://cache0.wonvt.st/live/14rw4rg1p40gaj1jl7u0v/master.m3u8"
+    "disney-xd": "https://cache0.wonvt.st/live/0sw6uxy1c6ro7z0wmk5ex/master.m3u8"
 }
 
 ALLOWED_HOSTS = {
