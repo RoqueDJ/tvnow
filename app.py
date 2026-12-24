@@ -15,8 +15,7 @@ ORIGIN = "https://tvnow.st"
 USER_AGENT = "Mozilla/5.0"
 
 CHANNELS = {
-    "nickelodeon": "https://cache0.wonvt.st/live/1ewxgzu023dos60vlh62k/master.m3u8",
-    "disney-xd": "https://cache0.wonvt.st/live/0sw6uxy1c6ro7z0wmk5ex/master.m3u8"
+    "feeeeeee": "https://cache0.wonvt.st/live/1mf2ifp0pj7j7u0c383rl/master.m3u8"
 }
 
 ALLOWED_HOSTS = {
