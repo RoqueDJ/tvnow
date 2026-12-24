@@ -11,6 +11,7 @@ from waitress import serve
 app = Flask(__name__)
 
 REFERER = "https://tvnow.st/"
+ORIGIN = "https://tvnow.st"
 USER_AGENT = "Mozilla/5.0"
 
 CHANNELS = {
@@ -34,17 +35,21 @@ thread_local = local()
 def get_session():
     if not hasattr(thread_local, "session"):
         session = requests.Session()
+
         session.headers.update({
+            "Origin": ORIGIN,
             "Referer": REFERER,
             "User-Agent": USER_AGENT,
             "Accept": "*/*",
             "Accept-Encoding": "identity"
         })
+
         adapter = requests.adapters.HTTPAdapter(
             pool_connections=4,
             pool_maxsize=4,
             max_retries=0
         )
+
         session.mount("https://", adapter)
         thread_local.session = session
 
@@ -85,6 +90,7 @@ def rewrite_playlist(content, base_url):
             continue
 
         if line.startswith("#"):
+
             def replace_uri(match):
                 original = match.group(2)
 
@@ -105,7 +111,9 @@ def rewrite_playlist(content, base_url):
                 line,
                 flags=re.IGNORECASE
             )
+
             output.append(line)
+
         else:
             output.append(
                 local_proxy_url(urljoin(base_url, line))
@@ -187,7 +195,10 @@ def proxy_response(url):
                     total_size += len(chunk)
 
                     if total_size > MAX_PLAYLIST_SIZE:
-                        return Response("Playlist too large", status=502)
+                        return Response(
+                            "Playlist too large",
+                            status=502
+                        )
 
                     chunks.append(chunk)
 
@@ -216,6 +227,7 @@ def proxy_response(url):
             "Last-Modified"
         ):
             value = upstream.headers.get(header)
+
             if value:
                 response_headers[header] = value
 
@@ -227,6 +239,7 @@ def proxy_response(url):
                 for chunk in iterator:
                     if chunk:
                         yield chunk
+
             finally:
                 upstream.close()
 
@@ -242,7 +255,10 @@ def proxy_response(url):
         if upstream is not None:
             upstream.close()
 
-        return Response("Upstream connection failed", status=502)
+        return Response(
+            "Upstream connection failed",
+            status=502
+        )
 
 
 @app.route("/")
@@ -300,4 +316,3 @@ if __name__ == "__main__":
         threads=4,
         connection_limit=20
     )
-    
