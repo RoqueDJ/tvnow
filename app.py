@@ -312,6 +312,6 @@ if __name__ == "__main__":
         app,
         host="0.0.0.0",
         port=int(os.environ.get("PORT", 5000)),
-        threads=4,
-        connection_limit=20
+        threads=8,
+        connection_limit=40
     )
