@@ -15,13 +15,12 @@ ORIGIN = "https://tvnow.st"
 USER_AGENT = "Mozilla/5.0"
 
 CHANNELS = {
-    "feeeeeee": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI0MDUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5OF8yM18yMTNfMTYzXzg4ODgiLCJ0cyI6MTc5ODMxMzI5NDc2Mn0"
+    "feeeeeee": "https://cache0.wonvt.st/live/1mf2ifp0pj7j7u0c383rl/master.m3u8"
 }
 
 ALLOWED_HOSTS = {
     "cache0.wonvt.st",
-    "silver-harbor-27.lifeisaware.workers.dev",
-    "chunk.tvnow247.today"
+    "silver-harbor-27.lifeisaware.workers.dev"
 }
 
 MAX_REDIRECTS = 5
