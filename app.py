@@ -20,7 +20,7 @@ CHANNELS = {
 
 ALLOWED_HOSTS = {
     "cache0.wonvt.st",
-    "silver-harbor-27.lifeisaware.workers.dev"
+    "silver-harbor-27.lifeisaware.workers.dev",
     "chunk.tvnow247.today"
 }
 
