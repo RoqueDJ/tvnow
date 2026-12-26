@@ -15,7 +15,7 @@ ORIGIN = "https://tvnow.st"
 USER_AGENT = "Mozilla/5.0"
 
 CHANNELS = {
-    "feeeeeee": "http://3serverx.com/live/tesfirst5@gmail.com/9667186323/688577.ts"
+    "feeeeeee": "https://cache0.wonvt.st/live/1mf2ifp0pj7j7u0c383rl/master.m3u8"
 }
 
 ALLOWED_HOSTS = {
